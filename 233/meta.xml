@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<meta>
+     <info author="JKING" type="misc" name="Skin-Staff" description="Skin-Staff" />
+     <script src="script.lua" type="client" />
+     <file src="233.txd" />
+     <file src="233.dff" />
+</meta>

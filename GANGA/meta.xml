@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<meta>
+    <info author="JKING" type="misc" name="Skins-255-256" description="Skins 255 y 256" />
+    <script src="client.lua" type="client" />
+    <file src="255.txd" />
+    <file src="255.dff" />
+    <file src="256.txd" />
+    <file src="256.dff" />
+</meta>

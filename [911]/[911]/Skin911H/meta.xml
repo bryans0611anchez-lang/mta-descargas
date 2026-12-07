@@ -1,0 +1,7 @@
+<meta>
+    <info author="gamby" name="skin" version="1.5.6" type="script" />
+    <script src="script.lua" type="client" cache="false" />
+	<file src="275.dff" />
+	<file src="275.txd" />
+</meta>
+

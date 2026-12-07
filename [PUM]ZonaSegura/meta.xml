@@ -1,0 +1,16 @@
+<meta>
+    <info author="angelmorales330" name="[A.M]ZonaSegura" description="Sistema de Zonas Seguras Premium - Azua RP" version="1.0.0" type="script" />
+
+    <!-- Cliente -->
+    <script src="client.lua" type="client" cache="false" />
+
+    <!-- Servidor: descomenta cuando tengas tu server.lua con los eventos
+         AZSafeZone:takeWeapons y AZSafeZone:returnWeapons -->
+    <!-- <script src="server.lua" type="server" /> -->
+
+    <!-- Archivos del cliente -->
+    <file src="font.ttf" />
+    <file src="icon.png" />
+    <file src="icon1.png" />
+    <file src="blur.fx" />
+</meta>

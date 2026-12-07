@@ -1,0 +1,5 @@
+<meta>
+     <script src = 'config.lua' type = 'shared' />
+     <script src = 'client/client.lua' type = 'client' cache = 'false' />
+     <file src = 'client/Montserrat-Bold.ttf' />
+</meta>

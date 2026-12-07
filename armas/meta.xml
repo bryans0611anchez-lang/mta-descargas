@@ -1,0 +1,54 @@
+<meta>
+    <info author="TuNombre" type="script" name="Pack Armas MTA" version="1.0" />
+    
+    <script src="client.lua" type="client" />
+
+    <!-- Archivos TXD y DFF -->
+    <file src="ak47.txd" type="client" />
+    <file src="ak47.dff" type="client" />
+
+    <file src="bat.txd" type="client" />
+    <file src="bat.dff" type="client" />
+
+    <file src="brassknuckle.txd" type="client" />
+    <file src="brassknuckle.dff" type="client" />
+
+    <file src="camera.txd" type="client" />
+    <file src="camera.dff" type="client" />
+
+    <file src="chnsaw.txd" type="client" />
+    <file src="chnsaw.dff" type="client" />
+
+    <file src="chromegun.txd" type="client" />
+    <file src="chromegun.dff" type="client" />
+
+    <file src="colt45.txd" type="client" />
+    <file src="colt45.dff" type="client" />
+
+    <file src="cuntgun.txd" type="client" />
+    <file src="cuntgun.dff" type="client" />
+
+    <file src="desert_eagle.txd" type="client" />
+    <file src="desert_eagle.dff" type="client" />
+
+    <file src="knifecur.txd" type="client" />
+    <file src="knifecur.dff" type="client" />
+
+    <file src="m4.txd" type="client" />
+    <file src="m4.dff" type="client" />
+
+    <file src="mp5lng.txd" type="client" />
+    <file src="mp5lng.dff" type="client" />
+
+    <file src="sawnoff.txd" type="client" />
+    <file src="sawnoff.dff" type="client" />
+
+    <file src="shotgspa.txd" type="client" />
+    <file src="shotgspa.dff" type="client" />
+
+    <file src="sniper.txd" type="client" />
+    <file src="sniper.dff" type="client" />
+
+    <file src="tec9.txd" type="client" />
+    <file src="tec9.dff" type="client" />
+</meta>

@@ -1,0 +1,10 @@
+<meta>
+    <script src="client.lua" type="client" />
+    <script src="server.lua" type="server" />
+	
+	<file src="background.png" />
+    <file src="font.ttf" />
+
+
+
+</meta>

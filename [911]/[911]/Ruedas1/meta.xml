@@ -1,0 +1,51 @@
+<meta>
+	<info type="misc" name="pack de ruedas" author="[M]ister y EstiloGTA" description="" version="1" />
+	
+	<file src="wheel/1074.txd" />
+	<file src="wheel/1074.dff" />
+	
+	<file src="wheel/1075.txd" />
+	<file src="wheel/1075.dff" />
+	
+	<file src="wheel/1076.txd" />
+	<file src="wheel/1076.dff" />
+	
+	<file src="wheel/1077.txd" />
+	<file src="wheel/1077.dff" />
+	
+	<file src="wheel/1078.txd" />
+	<file src="wheel/1078.dff" />
+	
+	<file src="wheel/1079.txd" />
+	<file src="wheel/1079.dff" />
+	
+	<file src="wheel/1080.txd" />
+	<file src="wheel/1080.dff" />
+	
+	<file src="wheel/1081.txd" />
+	<file src="wheel/1081.dff" />
+	
+	<file src="wheel/1082.txd" />
+	<file src="wheel/1082.dff" />
+	
+	<file src="wheel/1083.txd" />
+	<file src="wheel/1083.dff" />
+	
+	<file src="wheel/1084.txd" />
+	<file src="wheel/1084.dff" />
+	
+	<file src="wheel/1085.txd" />
+	<file src="wheel/1085.dff" />
+	
+	<file src="wheel/1096.txd" />
+	<file src="wheel/1096.dff" />
+	
+	<file src="wheel/1097.txd" />
+	<file src="wheel/1097.dff" />
+	
+	<file src="wheel/1098.txd" />
+	<file src="wheel/1098.dff" />
+   
+	<script type="client" src="wheelpack.lua" />
+	<!-- generated with http://mods-mta.blogspot.com.br/ -->
+</meta>

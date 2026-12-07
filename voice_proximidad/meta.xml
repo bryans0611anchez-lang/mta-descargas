@@ -1,0 +1,6 @@
+<meta>
+    <info author="Custom" name="Sistema Voice Proximidad" type="script" version="1.0" />
+    <script src="client.lua" type="client" cache="false" />
+    <file src="ring.png" />
+    <file src="mic.png" />
+</meta>

@@ -1,0 +1,6 @@
+﻿<meta>
+     <script src="client.lua" type="client" />
+     <file src="obj.txd" cache="false" />
+     <file src="obj.dff" cache="false" />
+     <file src="obj.col" cache="false" />
+</meta>

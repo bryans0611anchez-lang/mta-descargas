@@ -1,0 +1,6 @@
+<meta>
+    <script src="client.lua" type="client" />
+    <file src="disparo.mp3" />
+    <file src="micro_uzi.txd" />
+    <file src="micro_uzi.dff" />
+</meta>

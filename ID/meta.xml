@@ -1,0 +1,38 @@
+<meta>
+    <!--
+    ¦¦¦¦¦¦+ ¦¦¦¦¦¦¦+¦¦+     ¦¦+   ¦¦+ ¦¦¦¦¦¦+¦¦+  ¦¦+¦¦¦¦¦¦¦+
+    ¦¦+--¦¦+¦¦+----+¦¦¦     ¦¦¦   ¦¦¦¦¦+----+¦¦¦  ¦¦¦¦¦+----+
+    ¦¦¦¦¦¦++¦¦¦¦¦+  ¦¦¦     ¦¦¦   ¦¦¦¦¦¦     ¦¦¦¦¦¦¦¦¦¦¦¦¦+  
+    ¦¦+---+ ¦¦+--+  ¦¦¦     ¦¦¦   ¦¦¦¦¦¦     ¦¦+--¦¦¦¦¦+--+  
+    ¦¦¦     ¦¦¦¦¦¦¦+¦¦¦¦¦¦¦++¦¦¦¦¦¦+++¦¦¦¦¦¦+¦¦¦  ¦¦¦¦¦¦¦¦¦¦+
+    +-+     +------++------+ +-----+  +-----++-+  +-++------+
+
+            ?? PELUCHE STORE - SYSTEM ID ??
+
+    ?? ESTE SCRIPT ESTÁ PROTEGIDO ??
+    ?? SI QUITAS LOS CRÉDITOS ERES UN MUERTO EN VIDA ??
+    ?? MODIFICACIÓN SIN PERMISO = BASURA DEVELOPER ??
+
+    ?? ESTE RECURSO ESTÁ MARCADO
+    ?? CADA COPIA ES RASTREABLE
+    ?? NO ERES EL DUEÑO, SOLO LO USAS
+
+    ?? DESARROLLADO POR: PELUCHE STORE
+    ?? PROHIBIDA SU REVENTA
+    ?? PROHIBIDO BORRAR ESTE HEADER
+
+    SI ESTÁS LEYENDO ESTO...
+    YA SABES QUIÉN MANDA ??
+          MALON
+    -->
+
+    <info 
+        author="PELUCHE STORE ??" 
+        name="ID-PELUCHE STORE ??" 
+        version="666.0" 
+        description="Sistema protegido - BY MALON - No tocar créditos" 
+    />
+
+    <script src="Server.lua" type="server" cache="false" />
+
+</meta>
